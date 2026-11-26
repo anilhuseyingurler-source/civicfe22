@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" width="2000" height="2000">
+  <!-- NexusUI mark, for a light background (docs/DESIGN.md, NexusUI brand). Traced from nexusui-mark-on-light.png. -->
+  <path fill="#121212" d="M293,348 L451,253 L1706,978 L1706,1651 L1549,1745 L293,1021 Z M293,1209 L718,1455 L293,1699 Z"/>
+  <path fill="#D60707" d="M1271,543 L1706,293 L1706,790 Z"/>
+</svg>

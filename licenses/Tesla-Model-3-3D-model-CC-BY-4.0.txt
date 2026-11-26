@@ -1,0 +1,18 @@
+app/src/main/assets/models/tesla.glb (the built-in 3D car)
+
+Based on "Tesla Model 3 (Realistic Graphics)" by ChoochooLi
+https://sketchfab.com/3d-models/tesla-model-3-realistic-graphics-4cf4fa457fbe4f32808348d7b8a13939
+Author: https://sketchfab.com/ChoochooLi-sketchfab
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Changes made for this app:
+- Scaled to 4.7 m long, centred with the wheels on the floor.
+- Simplified (the body paint lightly, the cabin most), the body paint made recolourable with a clear coat, a small green scrap removed.
+- Each wheel's rim and tyre cut out of the shared axle parts as separate parts so they can turn and steer.
+- Headlight, fog-light and tail-light parts given their own materials so they can light up; the model's own glowing lamps turned off.
+- A reflection copy, studio floors, lane lines and a route-path material added.
+- A catalog photo (tesla.webp) rendered from the result.
+
+Tesla and Model 3 are trademarks of Tesla, Inc. This app is not affiliated with or endorsed by Tesla, Inc.

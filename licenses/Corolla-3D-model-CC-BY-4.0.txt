@@ -1,0 +1,16 @@
+corolla.glb in the repository's "cars" release (downloadable in Settings -> Car -> Car Models)
+
+Based on "Toyota Corolla" by Nieve5677 (niev)
+https://sketchfab.com/3d-models/toyota-corolla-723da379600d4fb9a3e9687e99ca68d5
+Author: https://sketchfab.com/niev
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Changes made for NexusUI:
+- Scaled to 4.7 m long, turned to face +Z, centred with the wheels on the floor.
+- Simplified (the body paint lightly), the body paint made recolourable with a clear coat.
+- Each wheel's rim, centre cap and tyre made separate parts so they can turn and steer; rims and tyres recoloured.
+- Headlight, fog-light and tail-light parts given their own materials so they can light up.
+- A reflection copy, studio floors, lane lines and a route-path material added.
+- A catalog photo (corolla.webp) rendered from the result.
