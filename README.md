@@ -118,4 +118,23 @@ Avanza and Corolla are trademarks of Toyota Motor Corporation. The look is inspi
 - 3D rendering with [Filament](https://github.com/google/filament) and maps with
   [MapLibre](https://maplibre.org) (Apache 2.0 / BSD).
 
-© NexusUI. The app is free to download and use; all rights reserved.
+## Source code and licence
+
+NexusUI is free software. Its full source code is in this repository, under the
+[GNU General Public License v3.0](LICENSE): you can read it, build it, change it and share it. If you share a changed
+version, it has to stay under the GPL with its source code published as well, and keep the credits.
+
+Copyright © 2026 iamfercatapang.
+
+**What each release was built from.** Every release names the exact commit of this repository it was built from,
+and the SHA-256 of its `NexusUI.apk`. Every push here is also built by GitHub Actions (*Actions* tab), so you can see
+the code compiles as published.
+
+**Build it yourself.** With JDK 17 and the Android SDK 35:
+
+```
+./gradlew testDebugUnitTest   # unit tests
+./gradlew assembleDebug       # app/build/outputs/apk/debug/app-debug.apk
+```
+
+A build of your own is signed with your own key, so uninstall the release version before installing it.

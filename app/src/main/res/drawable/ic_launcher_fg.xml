@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NexusUI app icon: the mark in white with its red triangle, 50 dp tall in the middle of the 108 dp adaptive icon
+     (inside the 66 dp safe circle). Shapes from docs/brand/nexusui-mark-on-dark.svg (2000 x 2000 units). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.033512" android:scaleY="0.033512" android:translateX="20.505" android:translateY="20.522">
+        <path android:fillColor="#FFFFFF" android:pathData="M293,348 L451,253 L1706,978 L1706,1651 L1549,1745 L293,1021 Z M293,1209 L718,1455 L293,1699 Z" />
+        <path android:fillColor="#D60707" android:pathData="M1271,543 L1706,293 L1706,790 Z" />
+    </group>
+</vector>
